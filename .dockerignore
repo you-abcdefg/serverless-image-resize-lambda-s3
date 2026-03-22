@@ -1,0 +1,7 @@
+node_modules
+function.zip
+.git
+.gitignore
+README.md
+# Dockerfileはビルドに必要なので除外しません（コメントアウト可）
+# Dockerfile
